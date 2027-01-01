@@ -1,1 +1,1 @@
-# AI-Usage-Data-Analysis
+# AIUsageDataAnalysis
